@@ -1,3 +1,5 @@
+
+
 tf.Transform example for building digital twin
 ====================
 
@@ -57,7 +59,7 @@ gcloud ml-engine local train --package-path trainer \
 To deploy your model to ML Engine
 ```
 gcloud ml-engine models create digitaltwin
-gcloud ml-engine versions create v1 --model=digitaltwin --origin=ORIGIN
+gcloud ml-engine versions create v1 --model=digitaltwin --origin=ORIGIN --default
 ```
 To test the deployed model:
 ```
